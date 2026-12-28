@@ -66,7 +66,25 @@
   .badge.err { background:rgba(239,68,68,.18); color:#f87171; }
   .empty { color:var(--muted); font-size:.85rem; padding:12px 0; text-align:center; }
 </style>
-</head>
+<style>
+@media (max-width: 640px) {
+  body { padding: 12px !important; }
+  .box, .card { padding: 12px !important; }
+  .chart { height: auto !important; }
+  .gex-track { height: 74px !important; margin: 18px 4px 4px !important; }
+  .gex-line { top: 32px !important; }
+  .omsd-band { top: 25px !important; }
+  .mk { top: 25px !important; }
+  .mk-lbl {
+    font-size: 0.60rem !important;
+    white-space: normal !important;
+    width: 68px !important;
+    margin-left: -25px !important;
+    text-align: center !important;
+    line-height: 1.15 !important;
+  }
+}
+</style></head>
 <body>
 <div class="wrap">
   <header>
@@ -78,14 +96,14 @@
       </div>
     </div>
     <div class="status-row">
-      <div class="live"><span class="dot ok"></span> Bot: SIGNET • agora (28/12 19:01)</div>
-      <div class="live"><span class="dot ok"></span> GEX: agora</div>
-      <div class="live"><span class="dot ok"></span> Snap: agora</div>
+      <div class="live"><span class="dot ok"></span> Bot: SIGNET • há 1 min (28/12 19:01)</div>
+      <div class="live"><span class="dot ok"></span> GEX: há 1 min</div>
+      <div class="live"><span class="dot ok"></span> Snap: há 1 min</div>
     </div>
   </header>
 
   
-  <div class="veredito">🎯 <b>Veredito:</b> Prêmio favorável, mas preço no meio do canal — aguarde aproximação da Call Wall para vender Call OTM. (agora)</div>
+  <div class="veredito">🎯 <b>Veredito:</b> Prêmio favorável, mas preço no meio do canal — aguarde aproximação da Call Wall para vender Call OTM. (há 1 min)</div>
 
   <section class="kpis">
     <div class="card"><div class="kpi-lbl">Sinal Atual</div><div class="kpi-val" style="color:#22c55e">LONG</div><div class="kpi-sub">[SIGNET-AGRESSIVO] Forcado LONG</div></div>
@@ -98,7 +116,7 @@
   <div class="box">
     <h2>Curva de Preço com níveis atuais (últimas 60 rodadas)</h2>
     
-    <svg viewBox="0 0 760 175" class="chart" preserveAspectRatio="none">
+    <svg viewBox="0 0 760 175" class="chart" preserveAspectRatio="xMidYMid meet">
       <defs><linearGradient id="grad" x1="0" y1="0" x2="0" y2="1">
         <stop offset="0%" stop-color="#22c55e" stop-opacity="0.30"/>
         <stop offset="100%" stop-color="#22c55e" stop-opacity="0"/>
@@ -125,7 +143,7 @@
 
   <div class="grid2">
     <div class="box">
-      <h2>Opções &amp; Volatilidade (Deribit) <span class="sub">agora</span></h2>
+      <h2>Opções &amp; Volatilidade (Deribit) <span class="sub">há 1 min</span></h2>
       <div class="macro-grid">
         <div class="m-item"><div class="m-lbl">DVOL</div><div class="m-val">61.2%</div></div>
         <div class="m-item"><div class="m-lbl">IVP</div><div class="m-val">93.4%</div></div>
@@ -137,7 +155,7 @@
       </div>
     </div>
     <div class="box">
-      <h2>Curva ATM (5 vencimentos) <span class="sub">agora</span></h2>
+      <h2>Curva ATM (5 vencimentos) <span class="sub">há 1 min</span></h2>
       <svg viewBox="0 0 540 145" class="chart"><polyline fill="none" stroke="#38bdf8" stroke-width="2.5" points="28.0,119.0 151.0,48.2 274.0,37.7 397.0,22.0 520.0,45.6"/><circle cx="28.0" cy="119.0" r="4" fill="#38bdf8" stroke="#070b12" stroke-width="2"/><text x="28.0" y="110.0" fill="#e5edf7" font-size="10" text-anchor="middle">51.7%</text><text x="28.0" y="138" fill="#8ea0b8" font-size="10" text-anchor="middle">29DEC26</text><circle cx="151.0" cy="48.2" r="4" fill="#38bdf8" stroke="#070b12" stroke-width="2"/><text x="151.0" y="39.2" fill="#e5edf7" font-size="10" text-anchor="middle">57.1%</text><text x="151.0" y="138" fill="#8ea0b8" font-size="10" text-anchor="middle">30DEC26</text><circle cx="274.0" cy="37.7" r="4" fill="#38bdf8" stroke="#070b12" stroke-width="2"/><text x="274.0" y="28.7" fill="#e5edf7" font-size="10" text-anchor="middle">57.9%</text><text x="274.0" y="138" fill="#8ea0b8" font-size="10" text-anchor="middle">31DEC26</text><circle cx="397.0" cy="22.0" r="4" fill="#38bdf8" stroke="#070b12" stroke-width="2"/><text x="397.0" y="13.0" fill="#e5edf7" font-size="10" text-anchor="middle">59.1%</text><text x="397.0" y="138" fill="#8ea0b8" font-size="10" text-anchor="middle">1JAN27</text><circle cx="520.0" cy="45.6" r="4" fill="#38bdf8" stroke="#070b12" stroke-width="2"/><text x="520.0" y="36.6" fill="#e5edf7" font-size="10" text-anchor="middle">57.3%</text><text x="520.0" y="138" fill="#8ea0b8" font-size="10" text-anchor="middle">8JAN27</text></svg>
     </div>
   </div>
